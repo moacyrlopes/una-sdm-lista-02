@@ -1,0 +1,10 @@
+{
+  "nome": "UNA",
+  "cidade": "Belo Horizonte",
+  "cursos": [
+    "Sistemas de Informação",
+    "Direito",
+    "Administração"
+  ],
+  "quantidadeAlunos": 12000
+}

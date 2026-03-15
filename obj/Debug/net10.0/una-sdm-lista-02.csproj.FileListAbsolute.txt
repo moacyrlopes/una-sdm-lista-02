@@ -1,0 +1,14 @@
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\bin\Debug\net10.0\una-sdm-lista-02.exe
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\bin\Debug\net10.0\una-sdm-lista-02.deps.json
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\bin\Debug\net10.0\una-sdm-lista-02.runtimeconfig.json
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\bin\Debug\net10.0\una-sdm-lista-02.dll
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\bin\Debug\net10.0\una-sdm-lista-02.pdb
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.AssemblyInfoInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.AssemblyInfo.cs
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.dll
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\refint\una-sdm-lista-02.dll
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.pdb
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\una-sdm-lista-02.genruntimeconfig.cache
+C:\Users\Usuario\OneDrive\Documentos\una-sdm-lista-02\obj\Debug\net10.0\ref\una-sdm-lista-02.dll

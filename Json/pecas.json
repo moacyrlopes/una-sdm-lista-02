@@ -1,0 +1,11 @@
+{
+  "pecas": [
+    {
+      "id": 1,
+      "nome": "Martelo",
+      "categoria": "Ferramenta",
+      "quantidade": 10,
+      "preco": 25.90
+    }
+  ]
+}
